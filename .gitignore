@@ -1,0 +1,7 @@
+*.class
+codetrack_settings.txt
+coding_problems.txt
+CodeTrackBackup.txt
+CodeTrackData.csv
+DashboardReport.txt
+.vscode/
